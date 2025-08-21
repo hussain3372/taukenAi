@@ -1,0 +1,160 @@
+{
+  "home": "О компании",
+  "solution": "Технологии",
+  "services": "Услуги",
+  "blogs": "Новости",
+  "career": "Карьера",
+  "about_us": "О нас",
+  "contact_us": "Связаться с нами",
+  "distributor_certificates": "Сертификаты",
+  "library": "Каталоги",
+  "start_trail": "Бесплатная консультация",
+  "vendors": "Наши вендоры",
+  "projects": "Проекты",
+  "trail": "пробный",
+  "vendors_list": {
+    "shg": {
+      "name": "SHG Conveyor Control (Германия)",
+      "items": {
+        "monitoring": "Мониторинга порезов в режиме реального времени"
+      }
+    },
+    "censor": {
+      "name": "2Censor (Австралия)",
+      "items": {
+        "mill_operation": "Высокопроизводительная эксплуатация мельниц",
+        "pipeline_monitoring": "Мониторинг пульпопроводов"
+      }
+    },
+    "intellithink": {
+      "name": "Intellithink (Индия)",
+      "items": {
+        "equipment_monitoring": "Мониторинг вращающегося оборудования"
+      }
+    },
+    "skygeo": {
+      "name": "SkyGeo (Нидерланды)",
+      "items": {
+        "satellite_monitoring": "Спутниковый мониторинг"
+      }
+    },
+    "ms4m": {
+      "name": "MS4M (Перу)",
+      "items": {
+        "fatigue_monitoring": "Система мониторинга усталости",
+        "underground_dispatch": "Подземная диспетчеризация",
+        "ore_blending": "Оптимизация шихтовки руды",
+        "precision_drilling": "Высокоточное бурение",
+        "precision_excavation": "Высокоточная выемка/экскавация",
+        "open_pit_optimization": "Оптимизация открытых горных работ"
+      }
+    },
+    "detect": {
+      "name": "Detect Technologies (США)",
+      "items": {
+        "ai_security": "Безопасность предприятий с использованием ИИ"
+      }
+    },
+    "flagman": {
+      "name": "Flagman (Индия)",
+      "items": {
+        "collision_prevention": "Предотвращение столкновений вилочных погрузчиков"
+      }
+    },
+    "korra": {
+      "name": "KorrAI (Канада)",
+      "items": {
+        "core_analysis": "Оптимизация анализа керна",
+        "ore_composition": "Анализ минерального состава руды"
+      }
+    },
+    "prediktera": {
+      "name": "Prediktera (Швеция)",
+      "items": {
+        "core_analysis": "Оптимизация анализа керна",
+        "ore_composition": "Анализ минерального состава руды"
+      }
+    },
+    "lithologiq": {
+      "name": "LithologiQ (Канада)",
+      "items": {
+        "core_analysis": "Мобильная гиперспектральная лаборатория для анализа керна"
+      }
+    },
+    "stratum": {
+      "name": "Stratum AI (Канада)",
+      "items": {
+        "ore_body_modeling": "Оптимизация моделирования рудных тел"
+      }
+    },
+    "beyond_mining": {
+      "name": "Beyond Mining (Бразилия)",
+      "items": {
+        "ore_blending": "Оптимизация шихтовки руды",
+        "smelting_optimization": "Машинное обучения для оптимизации плавки",
+        "flotation_optimization": "Машинное обучение для оптимизации процесса флотации"
+      }
+    },
+    "wipware": {
+      "name": "WipWare (Канада)",
+      "items": {
+        "ore_fragmentation": "Гранулометрический анализ руды"
+      }
+    },
+    "walz_scale": {
+      "name": "Walz Scale (Канада)",
+      "items": {
+        "conveyor_material": "Расчет объема материала на конвейере",
+        "railcar_material": "Расчет объема материала в вагоне"
+      }
+    },
+    "beltspy": {
+      "name": "BeltSpy (Австралия)",
+      "items": {
+        "conveyor_monitoring": "Мониторинг порезов конвейера"
+      }
+    },
+    "cbguard": {
+      "name": "CbGuard (Германия)",
+      "items": {
+        "conveyor_monitoring": "Система онлайн-мониторинга порезов и повреждений конвейерных лент"
+      }
+    },
+    "fluid_intelligence": {
+      "name": "Fluid Intelligence (Финляндия)",
+      "items": {
+        "oil_quality": "Мониторинг качества масла"
+      }
+    },
+    "aisimpro": {
+      "name": "AISimpro (Канада)",
+      "items": {
+        "gold_processing": "Оптимизация процессов переработки золота"
+      }
+    },
+    "jumine": {
+      "name": "Jumine (Канада)",
+      "items": {
+        "flotation_control": "ИИ для управления флотацией"
+      }
+    },
+    "hawk": {
+      "name": "Hawk Measurements (Австралия)",
+      "items": {
+        "pipeline_monitoring": "Система мониторинга трубопроводов"
+      }
+    },
+    "steinert": {
+      "name": "Steinert (Германия)",
+      "items": {
+        "magnetic_separators": "Магнитные сепараторы"
+      }
+    },
+    "rajant": {
+      "name": "Rajant Corporation (США)",
+      "items": {
+        "underground_networks": "Беспроводные сети для подземных работ"
+      }
+    }
+  }
+}

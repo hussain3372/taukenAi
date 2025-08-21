@@ -1,0 +1,22 @@
+/* ./src/index.css */
+
+/* Importing Tailwind's base, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap');
+
+.container-class {
+    max-width: 1440px;
+    margin: auto;
+}
+
+.montserrat-font {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.geologica-font {
+    font-family: 'Geologica', sans-serif;
+}

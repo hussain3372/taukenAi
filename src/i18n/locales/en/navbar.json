@@ -1,0 +1,161 @@
+{
+  "home": "Home",
+  "solution": "Solution",
+  "services": "Services",
+  "blogs": "Blogs",
+  "career": "Career",
+  "about_us": "About us",
+  "contact_us": "Contact us",
+  "distributor_certificates": "Distributor certificates",
+  "library": "Library",
+  "start_trail":"Start your free trial",
+  "vendors": "Our Vendors",
+  "projects": "Projects",
+    "trail": "trial",
+    "vendors_list": {
+      "shg": {
+        "name": "SHG Conveyor Control (Germany)",
+        "items": {
+          "monitoring": "Real-time cut monitoring"
+        }
+      },
+      "censor": {
+        "name": "2Censor (Australia)",
+        "items": {
+          "mill_operation": "High-performance mill operation",
+          "pipeline_monitoring": "Slurry pipeline monitoring"
+        }
+      },
+      "intellithink": {
+        "name": "Intellithink (India)",
+        "items": {
+          "equipment_monitoring": "Rotating equipment monitoring"
+        }
+      },
+      "skygeo": {
+        "name": "SkyGeo (Netherlands)",
+        "items": {
+          "satellite_monitoring": "Satellite monitoring"
+        }
+      },
+      "ms4m": {
+        "name": "MS4M (Peru)",
+        "items": {
+          "fatigue_monitoring": "Fatigue monitoring system",
+          "underground_dispatch": "Underground dispatch",
+          "ore_blending": "Ore blending optimization",
+          "precision_drilling": "High-precision drilling",
+          "precision_excavation": "High-precision excavation/loading",
+          "open_pit_optimization": "Open pit operations optimization"
+        }
+      },
+      "detect": {
+        "name": "Detect Technologies (USA)",
+        "items": {
+          "ai_security": "Enterprise security with AI"
+        }
+      },
+      "flagman": {
+        "name": "Flagman (India)",
+        "items": {
+          "collision_prevention": "Forklift collision prevention"
+        }
+      },
+      "korra": {
+        "name": "KorrAI (Canada)",
+        "items": {
+          "core_analysis": "Core analysis optimization",
+          "ore_composition": "Ore mineral composition analysis"
+        }
+      },
+      "prediktera": {
+        "name": "Prediktera (Sweden)",
+        "items": {
+          "core_analysis": "Core analysis optimization",
+          "ore_composition": "Ore mineral composition analysis"
+        }
+      },
+      "lithologiq": {
+        "name": "LithologiQ (Canada)",
+        "items": {
+          "core_analysis": "Mobile hyperspectral laboratory for core analysis"
+        }
+      },
+      "stratum": {
+        "name": "Stratum AI (Canada)",
+        "items": {
+          "ore_body_modeling": "Ore body modeling optimization"
+        }
+      },
+      "beyond_mining": {
+        "name": "Beyond Mining (Brazil)",
+        "items": {
+          "ore_blending": "Ore blending optimization",
+          "smelting_optimization": "Machine learning for smelting optimization",
+          "flotation_optimization": "Machine learning for flotation process optimization"
+        }
+      },
+      "wipware": {
+        "name": "WipWare (Canada)",
+        "items": {
+          "ore_fragmentation": "Ore fragmentation analysis"
+        }
+      },
+      "walz_scale": {
+        "name": "Walz Scale (Canada)",
+        "items": {
+          "conveyor_material": "Conveyor material volume calculation",
+          "railcar_material": "Railcar material volume calculation"
+        }
+      },
+      "beltspy": {
+        "name": "BeltSpy (Australia)",
+        "items": {
+          "conveyor_monitoring": "Conveyor belt cut monitoring"
+        }
+      },
+      "cbguard": {
+        "name": "CbGuard (Germany)",
+        "items": {
+          "conveyor_monitoring": "Online monitoring system for conveyor belt cuts and damages"
+        }
+      },
+      "fluid_intelligence": {
+        "name": "Fluid Intelligence (Finland)",
+        "items": {
+          "oil_quality": "Oil quality monitoring"
+        }
+      },
+      "aisimpro": {
+        "name": "AISimpro (Canada)",
+        "items": {
+          "gold_processing": "Gold processing optimization"
+        }
+      },
+      "jumine": {
+        "name": "Jumine (Canada)",
+        "items": {
+          "flotation_control": "AI for flotation control"
+        }
+      },
+      "hawk": {
+        "name": "Hawk Measurements (Australia)",
+        "items": {
+          "pipeline_monitoring": "Pipeline monitoring system"
+        }
+      },
+      "steinert": {
+        "name": "Steinert (Germany)",
+        "items": {
+          "magnetic_separators": "Magnetic separators"
+        }
+      },
+      "rajant": {
+        "name": "Rajant Corporation (USA)",
+        "items": {
+          "underground_networks": "Wireless networks for underground operations"
+        }
+      }
+    }
+  }
+  

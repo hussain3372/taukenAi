@@ -1,0 +1,22 @@
+{
+  "error_404_title": "Ошибка 404",
+  "page_not_found_title": "Страница не найдена",
+  "page_not_found_description": "Извините, запрашиваемая страница не найдена или была удалена.",
+  "resources_title": "Ресурсы",
+  "guides_title": "Руководства",
+  "support_title": "Поддержка",
+  "dummy_text_placeholder": "Lorem Ipsum — это просто текст-заполнитель для печати",
+  "learn_more": "Узнать больше",
+  "service_not_found_title": "Сервис не найден",
+  "service_not_found_description": "В настоящее время у нас возникли проблемы. Пожалуйста, попробуйте позже.",
+  "blogs_not_found_title": "Блоги не найдены",
+  "blogs_details_not_found_title": "Детали блога не найдены",
+  "failed_to_fetch_service": "Не удалось получить сервис",
+  "library_not_found": "Библиотека не найдена",
+  "library_error_message": "В данный момент у нас возникают проблемы. Пожалуйста, попробуйте позже.",
+  "see_all": "Смотреть все",
+  "start_trail": "Бесплатная консультация",
+  "see_more": "Подробнее",
+  "blog": "#Блог",
+  "solution": "#Решение"
+}
